@@ -1,0 +1,6 @@
+{
+  "name": "Porsche Experience Studio",
+  "description": "Premium Porsche dealer application featuring interactive color configurations, full specs, secure down-payment booking, and AI-enabled Sales Consultant chat assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
